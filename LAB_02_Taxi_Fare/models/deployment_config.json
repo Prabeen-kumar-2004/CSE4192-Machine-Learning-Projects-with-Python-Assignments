@@ -1,0 +1,4 @@
+{
+  "status": "not_trained",
+  "message": "Run python main.py to generate model configuration and trained artifacts."
+}
